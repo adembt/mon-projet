@@ -1,0 +1,95 @@
+.page {
+  max-width: 880px;
+  margin: 35px auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 22px;
+  color: #1f2937;
+}
+
+.search {
+  width: 100%;
+  padding: 11px;
+  border-radius: 7px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 22px;
+  background-color: #f8fafc;
+}
+
+.card {
+  background: #f9fafb;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 26px;
+  box-shadow: 0 4px 12px rgba(15,23,42,0.08);
+}
+
+.meta {
+  margin-bottom: 8px;
+}
+
+.category {
+  color: #6366f1;
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.date {
+  color: #64748b;
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 18px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.accepted {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.rejected {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.pending {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.actions {
+  margin-top: 12px;
+}
+
+.like {
+  background: #6366f1;
+  color: #ffffff;
+  border: none;
+  padding: 9px 13px;
+  border-radius: 7px;
+  margin-right: 8px;
+}
+
+.fav {
+  border: 1px solid #94a3b8;
+  padding: 9px 13px;
+  border-radius: 7px;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.favorites {
+  margin-top: 45px;
+}
+
+.favorites h2 {
+  margin-bottom: 18px;
+  color: #1f2937;
+}
